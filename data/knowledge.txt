@@ -1,0 +1,7 @@
+Artificial Intelligence is the field of creating machines that can perform tasks requiring human intelligence.
+
+Machine learning is a subset of artificial intelligence that focuses on training models using data.
+
+Cloud computing allows applications and data to be stored and accessed over the internet instead of local servers.
+
+AWS provides services like EC2 for computing and S3 for storage.
